@@ -1,0 +1,71 @@
+/* Design tokens measured from computed styles on magrabi.com/ae-en (see MAGRABI_WEBSITE_REFERENCE.md §1). */
+@font-face {
+  /* Licensed typeface — install it locally, or add url('/fonts/<file>.woff2') sources here after placing licensed files in /public/fonts. */
+  font-family: '29LT Bukra';
+  src: local('29LT Bukra Medium'), local('29LTBukra-Medium');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: '29LT Bukra';
+  src: local('29LT Bukra Bold'), local('29LTBukra-Bold');
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  /* Type */
+  --font-body: var(--font-public-sans), 'Public Sans', sans-serif;
+  --font-display: '29LT Bukra', var(--font-public-sans), 'Public Sans', sans-serif;
+  --fs-body: 14px;
+  --lh-body: 1.143; /* 16.002px */
+
+  /* Colour */
+  --c-black: #000;
+  --c-white: #fff;
+  --c-mint: #e7f3e3;
+  --c-grey-900: #3a3a3a;
+  --c-grey-600: #666;
+  --c-grey-400: #999;
+  --c-grey-200: #e5e5e5;
+  --c-grey-100: #f2f2f2;
+  --c-grey-50: #fafafa;
+  --c-border: #dee2e6;
+  --c-sale: #d92832;
+  --c-sale-nav: #ff0004;
+  --c-tab-dark: #2c322b;
+  --c-success: #1a8a3a;
+  --c-tabby: #3effa8;
+  --c-intro-bg: #f5f5f5;
+
+  /* Layout */
+  --gutter: 48px;
+  --container: 1344px;
+  --header-h: 80px;
+  --nav-h: 60px;
+  --bar-h: 40px;
+
+  /* Shape */
+  --r-pill: 800px;
+  --r-input: 4px;
+  --r-tile: 6px;
+  --r-card: 12px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --t-fast: 150ms;
+  --t-med: 300ms;
+
+  --shadow-drop: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 1199.98px) {
+  :root {
+    --header-h: 54px;
+  }
+}
+@media (max-width: 767.98px) {
+  :root {
+    --gutter: 16px;
+  }
+}
